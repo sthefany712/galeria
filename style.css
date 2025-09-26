@@ -7,7 +7,7 @@ body {
 
 }
 
-main{
+main {
     margin: 0%;
     height: 1%;
 
@@ -20,7 +20,6 @@ img {
     filter: grayscale(100%);
     transition: filter(0.50s);
 
-
 }
 
 img:hover {
@@ -32,17 +31,13 @@ img:hover {
 .galeria {
     display: flex;
     flex-direction: column;
-    gap: 15px;cs
-    
-
+    gap: 15px;
+    cs
 }
 
 .linha {
     display: flex;
     gap: 13px
-    
-
-
 }
 
 h1 {
@@ -73,15 +68,10 @@ h2 {
 .galeria img:hover {
     transform: scale(1.1);
 
-
-
-
 }
 
 p {
-   color: rgb(212, 13, 13);
-   text-align: center;
-   font-size: 23px;
-
-
+    color: rgb(212, 13, 13);
+    text-align: center;
+    font-size: 23px;
 }
